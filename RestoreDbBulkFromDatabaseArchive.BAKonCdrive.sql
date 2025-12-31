@@ -1,0 +1,1 @@
+RESTORE DATABASE [DatabaseArchive] FROM DISK = 'C:\SQLBackups\DatabaseArchive_20251231.BAK' WITH MOVE 'DatabaseArchive' TO 'C:\Program Files\Microsoft SQL Server\MSSQL16.MAINFYT\MSSQL\DATA\DatabaseArchive.mdf', MOVE 'DatabaseArchive_log' TO 'C:\Program Files\Microsoft SQL Server\MSSQL16.MAINFYT\MSSQL\DATA\DatabaseArchive_log.ldf', STATS = 5, RECOVERY, REPLACE;
